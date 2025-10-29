@@ -1,0 +1,15 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-romatbackend-dev-e1194-authRole",
+      "UnauthRoleArn": "arn:aws:iam::609406001911:role/amplify-romatbackend-dev-e1194-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::609406001911:role/amplify-romatbackend-dev-e1194-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-romatbackend-dev-e1194-deployment",
+      "UnauthRoleName": "amplify-romatbackend-dev-e1194-unauthRole",
+      "StackName": "amplify-romatbackend-dev-e1194",
+      "StackId": "arn:aws:cloudformation:us-east-1:609406001911:stack/amplify-romatbackend-dev-e1194/3edc0740-b500-11f0-8d7b-0affd902525f",
+      "AmplifyAppId": "d1w0qj8xcpdngf"
+    }
+  }
+}
